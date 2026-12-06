@@ -1,0 +1,5488 @@
+{
+ "seeds": {
+  "regeln": 71000,
+  "varianten": 72000,
+  "server": 73000
+ },
+ "regeln": {
+  "je_zelle": 200,
+  "faktoren": [
+   1.1,
+   1.5,
+   2.0
+  ],
+  "zellen": [
+   {
+    "familie": "gemischt",
+    "p": 0.5,
+    "n": 2,
+    "fall": 200,
+    "gleicher_schwerpunkt": 96,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.9081735,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 154.6199057,
+      "unter_fest": 123,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 156.992438,
+      "unter_fest": 117,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 161.7892885,
+      "unter_fest": 143,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 46,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01586500424,
+      "speicher_1.5_gt1": 97,
+      "speicher_1.5_gt5": 29,
+      "speicher_1.5_max": 0.06569793589,
+      "speicher_2.0_gt1": 104,
+      "speicher_2.0_gt5": 63,
+      "speicher_2.0_max": 0.1086022919,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 166.1697778,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 57,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04516282354,
+      "speicher_1.5_gt1": 71,
+      "speicher_1.5_gt5": 61,
+      "speicher_1.5_max": 0.1646941779,
+      "speicher_2.0_gt1": 78,
+      "speicher_2.0_gt5": 67,
+      "speicher_2.0_max": 0.2473093289,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 169.646349,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 40,
+      "speicher_1.1_gt5": 23,
+      "speicher_1.1_max": 0.2100630903,
+      "speicher_1.5_gt1": 48,
+      "speicher_1.5_gt5": 44,
+      "speicher_1.5_max": 0.3157735836,
+      "speicher_2.0_gt1": 58,
+      "speicher_2.0_gt5": 52,
+      "speicher_2.0_max": 0.3970417075,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 183.9579802,
+      "unter_fest": 160,
+      "neid": 160,
+      "leer_summe": 48.0,
+      "speicher_1.1_gt1": 105,
+      "speicher_1.1_gt5": 80,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 118,
+      "speicher_1.5_gt5": 115,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 127,
+      "speicher_2.0_gt5": 126,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       104,
+       55
+      ],
+      "prozessor_frei": [
+       96,
+       16
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       96,
+       0
+      ],
+      "gemischt": [
+       104,
+       71
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       83,
+       0
+      ],
+      "prozessor_frei": [
+       77,
+       9
+      ],
+      "beide_voll": [
+       40,
+       39
+      ],
+      "gleicher_schwerpunkt": [
+       96,
+       0
+      ],
+      "gemischt": [
+       104,
+       48
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.5,
+    "n": 3,
+    "fall": 200,
+    "gleicher_schwerpunkt": 48,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 148.0392847,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 154.2740988,
+      "unter_fest": 140,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 153.9769444,
+      "unter_fest": 134,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 166.4154807,
+      "unter_fest": 121,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 67,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0229452562,
+      "speicher_1.5_gt1": 110,
+      "speicher_1.5_gt5": 54,
+      "speicher_1.5_max": 0.09435289208,
+      "speicher_2.0_gt1": 117,
+      "speicher_2.0_gt5": 97,
+      "speicher_2.0_max": 0.1544430501,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 170.667339,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 64,
+      "speicher_1.1_gt5": 6,
+      "speicher_1.1_max": 0.058644417,
+      "speicher_1.5_gt1": 96,
+      "speicher_1.5_gt5": 65,
+      "speicher_1.5_max": 0.1659061788,
+      "speicher_2.0_gt1": 114,
+      "speicher_2.0_gt5": 92,
+      "speicher_2.0_max": 0.2679140079,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 179.5440618,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 77,
+      "speicher_1.1_gt5": 42,
+      "speicher_1.1_max": 0.244832089,
+      "speicher_1.5_gt1": 96,
+      "speicher_1.5_gt5": 91,
+      "speicher_1.5_max": 0.3824709041,
+      "speicher_2.0_gt1": 100,
+      "speicher_2.0_gt5": 96,
+      "speicher_2.0_max": 0.463414146,
+      "abgang_gt1": 26,
+      "abgang_max": 0.3003639485
+     },
+     "maxnutz": {
+      "auslastung_summe": 193.8288036,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 82.66666667,
+      "speicher_1.1_gt1": 137,
+      "speicher_1.1_gt5": 114,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 157,
+      "speicher_1.5_gt5": 148,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 164,
+      "speicher_2.0_gt5": 156,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 48,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       103,
+       74
+      ],
+      "prozessor_frei": [
+       97,
+       22
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       48,
+       0
+      ],
+      "gemischt": [
+       152,
+       96
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       66,
+       0
+      ],
+      "prozessor_frei": [
+       60,
+       22
+      ],
+      "beide_voll": [
+       74,
+       74
+      ],
+      "gleicher_schwerpunkt": [
+       48,
+       0
+      ],
+      "gemischt": [
+       152,
+       96
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.5,
+    "n": 5,
+    "fall": 200,
+    "gleicher_schwerpunkt": 9,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.2184831,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 156.4857508,
+      "unter_fest": 149,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 155.7818754,
+      "unter_fest": 155,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 173.0239358,
+      "unter_fest": 142,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 85,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03082892269,
+      "speicher_1.5_gt1": 109,
+      "speicher_1.5_gt5": 82,
+      "speicher_1.5_max": 0.1191281721,
+      "speicher_2.0_gt1": 119,
+      "speicher_2.0_gt5": 110,
+      "speicher_2.0_max": 0.1856665879,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 176.6192887,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 78,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04941279059,
+      "speicher_1.5_gt1": 112,
+      "speicher_1.5_gt5": 72,
+      "speicher_1.5_max": 0.1440328576,
+      "speicher_2.0_gt1": 133,
+      "speicher_2.0_gt5": 108,
+      "speicher_2.0_max": 0.1986075845,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 187.4560751,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 105,
+      "speicher_1.1_gt5": 77,
+      "speicher_1.1_max": 0.1992189171,
+      "speicher_1.5_gt1": 121,
+      "speicher_1.5_gt5": 113,
+      "speicher_1.5_max": 0.5574423304,
+      "speicher_2.0_gt1": 136,
+      "speicher_2.0_gt5": 128,
+      "speicher_2.0_max": 0.6363796554,
+      "abgang_gt1": 45,
+      "abgang_max": 0.4173183792
+     },
+     "maxnutz": {
+      "auslastung_summe": 198.723613,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 121.8,
+      "speicher_1.1_gt1": 188,
+      "speicher_1.1_gt5": 173,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 189,
+      "speicher_1.5_gt5": 181,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 192,
+      "speicher_2.0_gt5": 188,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 49,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       95,
+       85
+      ],
+      "prozessor_frei": [
+       105,
+       27
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       9,
+       0
+      ],
+      "gemischt": [
+       191,
+       112
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       45,
+       0
+      ],
+      "prozessor_frei": [
+       51,
+       18
+      ],
+      "beide_voll": [
+       104,
+       103
+      ],
+      "gleicher_schwerpunkt": [
+       9,
+       0
+      ],
+      "gemischt": [
+       191,
+       121
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.5,
+    "n": 10,
+    "fall": 200,
+    "gleicher_schwerpunkt": 0,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.3297107,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 155.0558267,
+      "unter_fest": 179,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 155.9229752,
+      "unter_fest": 179,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 179.002352,
+      "unter_fest": 163,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 102,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03442734802,
+      "speicher_1.5_gt1": 119,
+      "speicher_1.5_gt5": 110,
+      "speicher_1.5_max": 0.1311822601,
+      "speicher_2.0_gt1": 135,
+      "speicher_2.0_gt5": 126,
+      "speicher_2.0_max": 0.2026146572,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 182.0876456,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 97,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04351630785,
+      "speicher_1.5_gt1": 135,
+      "speicher_1.5_gt5": 97,
+      "speicher_1.5_max": 0.1498631837,
+      "speicher_2.0_gt1": 151,
+      "speicher_2.0_gt5": 131,
+      "speicher_2.0_max": 0.2187113451,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 196.3001031,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 160,
+      "speicher_1.1_gt5": 145,
+      "speicher_1.1_max": 0.3032110381,
+      "speicher_1.5_gt1": 174,
+      "speicher_1.5_gt5": 169,
+      "speicher_1.5_max": 0.6344890584,
+      "speicher_2.0_gt1": 178,
+      "speicher_2.0_gt5": 173,
+      "speicher_2.0_max": 0.7175684649,
+      "abgang_gt1": 97,
+      "abgang_max": 0.3556324732
+     },
+     "maxnutz": {
+      "auslastung_summe": 200.0,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 160.0,
+      "speicher_1.1_gt1": 199,
+      "speicher_1.1_gt5": 193,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 200,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 200,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 32,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       101,
+       100
+      ],
+      "prozessor_frei": [
+       99,
+       35
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       135
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       21,
+       0
+      ],
+      "prozessor_frei": [
+       21,
+       16
+      ],
+      "beide_voll": [
+       158,
+       158
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       174
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.5,
+    "n": 20,
+    "fall": 200,
+    "gleicher_schwerpunkt": 0,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.9200442,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 151.0285757,
+      "unter_fest": 188,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 8.881784197e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 8.881784197e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 149.4581465,
+      "unter_fest": 194,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 184.8714374,
+      "unter_fest": 166,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 108,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03511869383,
+      "speicher_1.5_gt1": 142,
+      "speicher_1.5_gt5": 126,
+      "speicher_1.5_max": 0.1334602059,
+      "speicher_2.0_gt1": 159,
+      "speicher_2.0_gt5": 151,
+      "speicher_2.0_max": 0.2064975074,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 187.6033526,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 112,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03918625748,
+      "speicher_1.5_gt1": 151,
+      "speicher_1.5_gt5": 125,
+      "speicher_1.5_max": 0.1495142589,
+      "speicher_2.0_gt1": 166,
+      "speicher_2.0_gt5": 157,
+      "speicher_2.0_max": 0.207118919,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 199.0801249,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 185,
+      "speicher_1.1_gt5": 179,
+      "speicher_1.1_max": 0.2616115347,
+      "speicher_1.5_gt1": 192,
+      "speicher_1.5_gt5": 189,
+      "speicher_1.5_max": 0.6828782174,
+      "speicher_2.0_gt1": 194,
+      "speicher_2.0_gt5": 191,
+      "speicher_2.0_max": 0.7870101665,
+      "abgang_gt1": 98,
+      "abgang_max": 0.1570164121
+     },
+     "maxnutz": {
+      "auslastung_summe": 200.0,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 180.0,
+      "speicher_1.1_gt1": 200,
+      "speicher_1.1_gt5": 199,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 200,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 200,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 16,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       101,
+       101
+      ],
+      "prozessor_frei": [
+       99,
+       50
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       151
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       6,
+       0
+      ],
+      "prozessor_frei": [
+       12,
+       10
+      ],
+      "beide_voll": [
+       182,
+       182
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       192
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.8,
+    "n": 2,
+    "fall": 200,
+    "gleicher_schwerpunkt": 129,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.7010447,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 150.034705,
+      "unter_fest": 172,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 156.1588935,
+      "unter_fest": 60,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 158.125903,
+      "unter_fest": 161,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 53,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01557753573,
+      "speicher_1.5_gt1": 124,
+      "speicher_1.5_gt5": 27,
+      "speicher_1.5_max": 0.06433102659,
+      "speicher_2.0_gt1": 137,
+      "speicher_2.0_gt5": 69,
+      "speicher_2.0_max": 0.106699624,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 162.3073082,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 40,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04543000767,
+      "speicher_1.5_gt1": 48,
+      "speicher_1.5_gt5": 41,
+      "speicher_1.5_max": 0.1647372664,
+      "speicher_2.0_gt1": 54,
+      "speicher_2.0_gt5": 50,
+      "speicher_2.0_max": 0.2492228553,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 165.2998728,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 30,
+      "speicher_1.1_gt5": 20,
+      "speicher_1.1_max": 0.1933686088,
+      "speicher_1.5_gt1": 39,
+      "speicher_1.5_gt5": 34,
+      "speicher_1.5_max": 0.3434537518,
+      "speicher_2.0_gt1": 44,
+      "speicher_2.0_gt5": 37,
+      "speicher_2.0_max": 0.3888111968,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 179.6341,
+      "unter_fest": 168,
+      "neid": 168,
+      "leer_summe": 64.5,
+      "speicher_1.1_gt1": 65,
+      "speicher_1.1_gt5": 51,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 74,
+      "speicher_1.5_gt5": 67,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 75,
+      "speicher_2.0_gt5": 70,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       159,
+       37
+      ],
+      "prozessor_frei": [
+       41,
+       11
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       129,
+       0
+      ],
+      "gemischt": [
+       71,
+       48
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       140,
+       0
+      ],
+      "prozessor_frei": [
+       28,
+       8
+      ],
+      "beide_voll": [
+       32,
+       31
+      ],
+      "gleicher_schwerpunkt": [
+       129,
+       0
+      ],
+      "gemischt": [
+       71,
+       39
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.8,
+    "n": 3,
+    "fall": 200,
+    "gleicher_schwerpunkt": 108,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 149.5738163,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 145.3393284,
+      "unter_fest": 181,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 155.513711,
+      "unter_fest": 62,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 159.4121557,
+      "unter_fest": 152,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 92,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.02304706589,
+      "speicher_1.5_gt1": 157,
+      "speicher_1.5_gt5": 68,
+      "speicher_1.5_max": 0.09596802127,
+      "speicher_2.0_gt1": 165,
+      "speicher_2.0_gt5": 120,
+      "speicher_2.0_max": 0.1589861228,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 162.8772441,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 47,
+      "speicher_1.1_gt5": 1,
+      "speicher_1.1_max": 0.05684416278,
+      "speicher_1.5_gt1": 65,
+      "speicher_1.5_gt5": 40,
+      "speicher_1.5_max": 0.1409700493,
+      "speicher_2.0_gt1": 72,
+      "speicher_2.0_gt5": 52,
+      "speicher_2.0_max": 0.1770328753,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 168.0753143,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 43,
+      "speicher_1.1_gt5": 23,
+      "speicher_1.1_max": 0.177616329,
+      "speicher_1.5_gt1": 50,
+      "speicher_1.5_gt5": 42,
+      "speicher_1.5_max": 0.4084225196,
+      "speicher_2.0_gt1": 56,
+      "speicher_2.0_gt5": 50,
+      "speicher_2.0_max": 0.451076585,
+      "abgang_gt1": 14,
+      "abgang_max": 0.2928868064
+     },
+     "maxnutz": {
+      "auslastung_summe": 186.3959289,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 102.6666667,
+      "speicher_1.1_gt1": 90,
+      "speicher_1.1_gt5": 72,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 92,
+      "speicher_1.5_gt5": 89,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 93,
+      "speicher_2.0_gt5": 92,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 27,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       166,
+       58
+      ],
+      "prozessor_frei": [
+       34,
+       7
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       108,
+       0
+      ],
+      "gemischt": [
+       92,
+       65
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       138,
+       0
+      ],
+      "prozessor_frei": [
+       19,
+       7
+      ],
+      "beide_voll": [
+       43,
+       43
+      ],
+      "gleicher_schwerpunkt": [
+       108,
+       0
+      ],
+      "gemischt": [
+       92,
+       50
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.8,
+    "n": 5,
+    "fall": 200,
+    "gleicher_schwerpunkt": 56,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.4875146,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 141.1964541,
+      "unter_fest": 196,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 161.4746477,
+      "unter_fest": 65,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 163.5735455,
+      "unter_fest": 164,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 159,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.02904586144,
+      "speicher_1.5_gt1": 184,
+      "speicher_1.5_gt5": 132,
+      "speicher_1.5_max": 0.1126099651,
+      "speicher_2.0_gt1": 191,
+      "speicher_2.0_gt5": 178,
+      "speicher_2.0_max": 0.1762342279,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 167.2755638,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 91,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03313732058,
+      "speicher_1.5_gt1": 126,
+      "speicher_1.5_gt5": 63,
+      "speicher_1.5_max": 0.1274973518,
+      "speicher_2.0_gt1": 130,
+      "speicher_2.0_gt5": 88,
+      "speicher_2.0_max": 0.2023486159,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 175.4624167,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 61,
+      "speicher_1.1_gt5": 38,
+      "speicher_1.1_max": 0.1662258681,
+      "speicher_1.5_gt1": 63,
+      "speicher_1.5_gt5": 61,
+      "speicher_1.5_max": 0.4938837504,
+      "speicher_2.0_gt1": 65,
+      "speicher_2.0_gt5": 64,
+      "speicher_2.0_max": 0.5056195984,
+      "abgang_gt1": 34,
+      "abgang_max": 0.2869687715
+     },
+     "maxnutz": {
+      "auslastung_summe": 195.1444188,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 131.2,
+      "speicher_1.1_gt1": 144,
+      "speicher_1.1_gt5": 129,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 143,
+      "speicher_1.5_gt5": 142,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 144,
+      "speicher_2.0_gt5": 141,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 28,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       185,
+       121
+      ],
+      "prozessor_frei": [
+       15,
+       5
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       56,
+       0
+      ],
+      "gemischt": [
+       144,
+       126
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       135,
+       0
+      ],
+      "prozessor_frei": [
+       4,
+       2
+      ],
+      "beide_voll": [
+       61,
+       61
+      ],
+      "gleicher_schwerpunkt": [
+       56,
+       0
+      ],
+      "gemischt": [
+       144,
+       63
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.8,
+    "n": 10,
+    "fall": 200,
+    "gleicher_schwerpunkt": 22,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.3156557,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 136.4699785,
+      "unter_fest": 200,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 164.766993,
+      "unter_fest": 79,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 163.2513827,
+      "unter_fest": 186,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 188,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03033468224,
+      "speicher_1.5_gt1": 197,
+      "speicher_1.5_gt5": 182,
+      "speicher_1.5_max": 0.1169671908,
+      "speicher_2.0_gt1": 198,
+      "speicher_2.0_gt5": 197,
+      "speicher_2.0_max": 0.1826405551,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 166.6400511,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 84,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03090630674,
+      "speicher_1.5_gt1": 154,
+      "speicher_1.5_gt5": 52,
+      "speicher_1.5_max": 0.1205962695,
+      "speicher_2.0_gt1": 166,
+      "speicher_2.0_gt5": 91,
+      "speicher_2.0_max": 0.1912687469,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 181.3660015,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 78,
+      "speicher_1.1_gt5": 36,
+      "speicher_1.1_max": 0.1658129393,
+      "speicher_1.5_gt1": 79,
+      "speicher_1.5_gt5": 66,
+      "speicher_1.5_max": 0.4021558396,
+      "speicher_2.0_gt1": 79,
+      "speicher_2.0_gt5": 68,
+      "speicher_2.0_max": 0.4803921925,
+      "abgang_gt1": 32,
+      "abgang_max": 0.1928867397
+     },
+     "maxnutz": {
+      "auslastung_summe": 198.8965777,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 162.2,
+      "speicher_1.1_gt1": 177,
+      "speicher_1.1_gt5": 171,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 177,
+      "speicher_1.5_gt5": 177,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 178,
+      "speicher_2.0_gt5": 174,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 29,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       195,
+       152
+      ],
+      "prozessor_frei": [
+       5,
+       2
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       22,
+       0
+      ],
+      "gemischt": [
+       178,
+       154
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       121,
+       0
+      ],
+      "prozessor_frei": [
+       0,
+       0
+      ],
+      "beide_voll": [
+       79,
+       79
+      ],
+      "gleicher_schwerpunkt": [
+       22,
+       0
+      ],
+      "gemischt": [
+       178,
+       79
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gemischt",
+    "p": 0.8,
+    "n": 20,
+    "fall": 200,
+    "gleicher_schwerpunkt": 0,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 150.5933569,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 130.9953276,
+      "unter_fest": 200,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 6.661338148e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 6.661338148e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 170.2714043,
+      "unter_fest": 117,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 165.0976719,
+      "unter_fest": 198,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 200,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0366667167,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 200,
+      "speicher_1.5_max": 0.1383695695,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 200,
+      "speicher_2.0_max": 0.2123694682,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 168.8669367,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 109,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0291476741,
+      "speicher_1.5_gt1": 192,
+      "speicher_1.5_gt5": 52,
+      "speicher_1.5_max": 0.1043643742,
+      "speicher_2.0_gt1": 192,
+      "speicher_2.0_gt5": 112,
+      "speicher_2.0_max": 0.1338233746,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 189.8209188,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 113,
+      "speicher_1.1_gt5": 55,
+      "speicher_1.1_max": 0.199754723,
+      "speicher_1.5_gt1": 114,
+      "speicher_1.5_gt5": 93,
+      "speicher_1.5_max": 0.4230675758,
+      "speicher_2.0_gt1": 114,
+      "speicher_2.0_gt5": 95,
+      "speicher_2.0_max": 0.4494944412,
+      "abgang_gt1": 59,
+      "abgang_max": 0.1875421691
+     },
+     "maxnutz": {
+      "auslastung_summe": 200.0,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 180.0,
+      "speicher_1.1_gt1": 198,
+      "speicher_1.1_gt5": 198,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 199,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 198,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 20,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       200,
+       192
+      ],
+      "prozessor_frei": [
+       0,
+       0
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       192
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       83,
+       0
+      ],
+      "prozessor_frei": [
+       0,
+       0
+      ],
+      "beide_voll": [
+       117,
+       114
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       114
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.5,
+    "n": 2,
+    "fall": 200,
+    "gleicher_schwerpunkt": 105,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.7280381,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 121.9452713,
+      "unter_fest": 150,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 122.1009215,
+      "unter_fest": 145,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 149.5747955,
+      "unter_fest": 105,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 31,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01342215032,
+      "speicher_1.5_gt1": 79,
+      "speicher_1.5_gt5": 25,
+      "speicher_1.5_max": 0.05874032689,
+      "speicher_2.0_gt1": 92,
+      "speicher_2.0_gt5": 47,
+      "speicher_2.0_max": 0.1016350463,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 152.1954985,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 43,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.022504604,
+      "speicher_1.5_gt1": 58,
+      "speicher_1.5_gt5": 45,
+      "speicher_1.5_max": 0.1032303843,
+      "speicher_2.0_gt1": 75,
+      "speicher_2.0_gt5": 60,
+      "speicher_2.0_max": 0.1871420254,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 155.8575528,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 71,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04267057735,
+      "speicher_1.5_gt1": 93,
+      "speicher_1.5_gt5": 71,
+      "speicher_1.5_max": 0.2133528868,
+      "speicher_2.0_gt1": 95,
+      "speicher_2.0_gt5": 85,
+      "speicher_2.0_max": 0.3594383352,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 158.2596979,
+      "unter_fest": 105,
+      "neid": 105,
+      "leer_summe": 52.5,
+      "speicher_1.1_gt1": 71,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04267057735,
+      "speicher_1.5_gt1": 93,
+      "speicher_1.5_gt5": 71,
+      "speicher_1.5_max": 0.2133528868,
+      "speicher_2.0_gt1": 95,
+      "speicher_2.0_gt5": 85,
+      "speicher_2.0_max": 0.4267057735,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       101,
+       46
+      ],
+      "prozessor_frei": [
+       99,
+       12
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       105,
+       0
+      ],
+      "gemischt": [
+       95,
+       58
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       55,
+       0
+      ],
+      "prozessor_frei": [
+       50,
+       0
+      ],
+      "beide_voll": [
+       95,
+       93
+      ],
+      "gleicher_schwerpunkt": [
+       105,
+       0
+      ],
+      "gemischt": [
+       95,
+       93
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.5,
+    "n": 3,
+    "fall": 200,
+    "gleicher_schwerpunkt": 56,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.6307567,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 128.4772134,
+      "unter_fest": 170,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 3.330669074e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 126.7839053,
+      "unter_fest": 174,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 147.1953953,
+      "unter_fest": 56,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 15,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01359196465,
+      "speicher_1.5_gt1": 85,
+      "speicher_1.5_gt5": 6,
+      "speicher_1.5_max": 0.05551951849,
+      "speicher_2.0_gt1": 89,
+      "speicher_2.0_gt5": 53,
+      "speicher_2.0_max": 0.09177755559,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 147.6885339,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 20,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01276320097,
+      "speicher_1.5_gt1": 60,
+      "speicher_1.5_gt5": 18,
+      "speicher_1.5_max": 0.06071626905,
+      "speicher_2.0_gt1": 65,
+      "speicher_2.0_gt5": 45,
+      "speicher_2.0_max": 0.11448164,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 176.4954069,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 118,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04650658989,
+      "speicher_1.5_gt1": 144,
+      "speicher_1.5_gt5": 116,
+      "speicher_1.5_max": 0.1892577667,
+      "speicher_2.0_gt1": 144,
+      "speicher_2.0_gt5": 134,
+      "speicher_2.0_max": 0.3784933924,
+      "abgang_gt1": 37,
+      "abgang_max": 0.1247819057
+     },
+     "maxnutz": {
+      "auslastung_summe": 178.4165062,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 85.33333333,
+      "speicher_1.1_gt1": 112,
+      "speicher_1.1_gt5": 35,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 142,
+      "speicher_1.5_gt5": 118,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 144,
+      "speicher_2.0_gt5": 129,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 36,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       91,
+       60
+      ],
+      "prozessor_frei": [
+       109,
+       0
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       56,
+       0
+      ],
+      "gemischt": [
+       144,
+       60
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       26,
+       0
+      ],
+      "prozessor_frei": [
+       30,
+       0
+      ],
+      "beide_voll": [
+       144,
+       144
+      ],
+      "gleicher_schwerpunkt": [
+       56,
+       0
+      ],
+      "gemischt": [
+       144,
+       144
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.5,
+    "n": 5,
+    "fall": 200,
+    "gleicher_schwerpunkt": 20,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.71826,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 130.4126441,
+      "unter_fest": 183,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 127.9888768,
+      "unter_fest": 186,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 157.4432703,
+      "unter_fest": 20,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 44,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01846935367,
+      "speicher_1.5_gt1": 90,
+      "speicher_1.5_gt5": 26,
+      "speicher_1.5_max": 0.07416673362,
+      "speicher_2.0_gt1": 99,
+      "speicher_2.0_gt5": 68,
+      "speicher_2.0_max": 0.120794974,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 157.2756387,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 20,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01430239553,
+      "speicher_1.5_gt1": 69,
+      "speicher_1.5_gt5": 17,
+      "speicher_1.5_max": 0.06764219589,
+      "speicher_2.0_gt1": 89,
+      "speicher_2.0_gt5": 48,
+      "speicher_2.0_max": 0.1267132306,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 190.9340747,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 158,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04759618238,
+      "speicher_1.5_gt1": 171,
+      "speicher_1.5_gt5": 154,
+      "speicher_1.5_max": 0.2135419924,
+      "speicher_2.0_gt1": 173,
+      "speicher_2.0_gt5": 164,
+      "speicher_2.0_max": 0.3947773303,
+      "abgang_gt1": 80,
+      "abgang_max": 0.1619893937
+     },
+     "maxnutz": {
+      "auslastung_summe": 192.5287671,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 124.0,
+      "speicher_1.1_gt1": 158,
+      "speicher_1.1_gt5": 94,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 179,
+      "speicher_1.5_gt5": 163,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 180,
+      "speicher_2.0_gt5": 172,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 38,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       89,
+       69
+      ],
+      "prozessor_frei": [
+       111,
+       0
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       20,
+       0
+      ],
+      "gemischt": [
+       180,
+       69
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       14,
+       0
+      ],
+      "prozessor_frei": [
+       17,
+       3
+      ],
+      "beide_voll": [
+       169,
+       168
+      ],
+      "gleicher_schwerpunkt": [
+       20,
+       0
+      ],
+      "gemischt": [
+       180,
+       171
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.5,
+    "n": 10,
+    "fall": 200,
+    "gleicher_schwerpunkt": 1,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.4537992,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 124.2800328,
+      "unter_fest": 196,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 122.9546231,
+      "unter_fest": 197,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 171.4049002,
+      "unter_fest": 6,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 89,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.02251428504,
+      "speicher_1.5_gt1": 110,
+      "speicher_1.5_gt5": 67,
+      "speicher_1.5_max": 0.09066500812,
+      "speicher_2.0_gt1": 119,
+      "speicher_2.0_gt5": 111,
+      "speicher_2.0_max": 0.1478218944,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 172.2162689,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 47,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01845102612,
+      "speicher_1.5_gt1": 116,
+      "speicher_1.5_gt5": 44,
+      "speicher_1.5_max": 0.08591430247,
+      "speicher_2.0_gt1": 121,
+      "speicher_2.0_gt5": 104,
+      "speicher_2.0_max": 0.1582340379,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 198.5862375,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 192,
+      "speicher_1.1_gt5": 2,
+      "speicher_1.1_max": 0.05211792259,
+      "speicher_1.5_gt1": 193,
+      "speicher_1.5_gt5": 192,
+      "speicher_1.5_max": 0.2010425547,
+      "speicher_2.0_gt1": 193,
+      "speicher_2.0_gt5": 193,
+      "speicher_2.0_max": 0.3418936752,
+      "abgang_gt1": 122,
+      "abgang_max": 0.08097381483
+     },
+     "maxnutz": {
+      "auslastung_summe": 199.636377,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 160.1,
+      "speicher_1.1_gt1": 193,
+      "speicher_1.1_gt5": 172,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 199,
+      "speicher_1.5_gt5": 196,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 199,
+      "speicher_2.0_gt5": 189,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 28,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       100,
+       99
+      ],
+      "prozessor_frei": [
+       100,
+       17
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       1,
+       0
+      ],
+      "gemischt": [
+       199,
+       116
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       3,
+       0
+      ],
+      "prozessor_frei": [
+       4,
+       0
+      ],
+      "beide_voll": [
+       193,
+       193
+      ],
+      "gleicher_schwerpunkt": [
+       1,
+       0
+      ],
+      "gemischt": [
+       199,
+       193
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.5,
+    "n": 20,
+    "fall": 200,
+    "gleicher_schwerpunkt": 0,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.4058689,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 121.989323,
+      "unter_fest": 199,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 7.771561172e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 7.771561172e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 119.6960401,
+      "unter_fest": 200,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 177.118966,
+      "unter_fest": 1,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 96,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.02097991021,
+      "speicher_1.5_gt1": 108,
+      "speicher_1.5_gt5": 89,
+      "speicher_1.5_max": 0.08481014344,
+      "speicher_2.0_gt1": 123,
+      "speicher_2.0_gt5": 114,
+      "speicher_2.0_max": 0.1387658216,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 177.7813091,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 49,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01654137594,
+      "speicher_1.5_gt1": 110,
+      "speicher_1.5_gt5": 46,
+      "speicher_1.5_max": 0.07757414719,
+      "speicher_2.0_gt1": 125,
+      "speicher_2.0_gt5": 110,
+      "speicher_2.0_max": 0.1439792285,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 199.8441982,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 199,
+      "speicher_1.1_gt5": 5,
+      "speicher_1.1_max": 0.06987864003,
+      "speicher_1.5_gt1": 199,
+      "speicher_1.5_gt5": 199,
+      "speicher_1.5_max": 0.2498413748,
+      "speicher_2.0_gt1": 199,
+      "speicher_2.0_gt5": 199,
+      "speicher_2.0_max": 0.3847313927,
+      "abgang_gt1": 110,
+      "abgang_max": 0.04298551341
+     },
+     "maxnutz": {
+      "auslastung_summe": 200.0,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 180.0,
+      "speicher_1.1_gt1": 197,
+      "speicher_1.1_gt5": 192,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 199,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 195,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 24,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       95,
+       95
+      ],
+      "prozessor_frei": [
+       105,
+       15
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       110
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       0,
+       0
+      ],
+      "prozessor_frei": [
+       1,
+       0
+      ],
+      "beide_voll": [
+       199,
+       199
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       199
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.8,
+    "n": 2,
+    "fall": 200,
+    "gleicher_schwerpunkt": 131,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.5614024,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 119.1106441,
+      "unter_fest": 194,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 120.8226062,
+      "unter_fest": 75,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 140.2041668,
+      "unter_fest": 131,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 32,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01338097804,
+      "speicher_1.5_gt1": 111,
+      "speicher_1.5_gt5": 28,
+      "speicher_1.5_max": 0.05858027517,
+      "speicher_2.0_gt1": 137,
+      "speicher_2.0_gt5": 42,
+      "speicher_2.0_max": 0.1013911129,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 142.0664346,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 37,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.02249908449,
+      "speicher_1.5_gt1": 47,
+      "speicher_1.5_gt5": 37,
+      "speicher_1.5_max": 0.1032071563,
+      "speicher_2.0_gt1": 52,
+      "speicher_2.0_gt5": 49,
+      "speicher_2.0_max": 0.1871038557,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 144.5637373,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 53,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04265073838,
+      "speicher_1.5_gt1": 67,
+      "speicher_1.5_gt5": 53,
+      "speicher_1.5_max": 0.2132536919,
+      "speicher_2.0_gt1": 69,
+      "speicher_2.0_gt5": 60,
+      "speicher_2.0_max": 0.3591441929,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 147.7540087,
+      "unter_fest": 131,
+      "neid": 131,
+      "leer_summe": 65.5,
+      "speicher_1.1_gt1": 53,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04265073838,
+      "speicher_1.5_gt1": 67,
+      "speicher_1.5_gt5": 53,
+      "speicher_1.5_max": 0.2132536919,
+      "speicher_2.0_gt1": 69,
+      "speicher_2.0_gt5": 60,
+      "speicher_2.0_max": 0.4265073838,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       164,
+       39
+      ],
+      "prozessor_frei": [
+       36,
+       8
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       131,
+       0
+      ],
+      "gemischt": [
+       69,
+       47
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       125,
+       0
+      ],
+      "prozessor_frei": [
+       6,
+       0
+      ],
+      "beide_voll": [
+       69,
+       67
+      ],
+      "gleicher_schwerpunkt": [
+       131,
+       0
+      ],
+      "gemischt": [
+       69,
+       67
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.8,
+    "n": 3,
+    "fall": 200,
+    "gleicher_schwerpunkt": 102,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.5958944,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 118.4159061,
+      "unter_fest": 199,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 126.2603278,
+      "unter_fest": 99,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 137.9885532,
+      "unter_fest": 102,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 21,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0146448976,
+      "speicher_1.5_gt1": 157,
+      "speicher_1.5_gt5": 4,
+      "speicher_1.5_max": 0.05959636849,
+      "speicher_2.0_gt1": 171,
+      "speicher_2.0_gt5": 54,
+      "speicher_2.0_max": 0.09802574745,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 138.0511776,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 13,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01268661649,
+      "speicher_1.5_gt1": 69,
+      "speicher_1.5_gt5": 10,
+      "speicher_1.5_max": 0.06036954155,
+      "speicher_2.0_gt1": 72,
+      "speicher_2.0_gt5": 46,
+      "speicher_2.0_max": 0.1138650993,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 156.9877762,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 79,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04529399112,
+      "speicher_1.5_gt1": 98,
+      "speicher_1.5_gt5": 78,
+      "speicher_1.5_max": 0.1737661139,
+      "speicher_2.0_gt1": 98,
+      "speicher_2.0_gt5": 94,
+      "speicher_2.0_max": 0.347391523,
+      "abgang_gt1": 32,
+      "abgang_max": 0.1393072379
+     },
+     "maxnutz": {
+      "auslastung_summe": 160.7609414,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 100.6666667,
+      "speicher_1.1_gt1": 77,
+      "speicher_1.1_gt5": 31,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 97,
+      "speicher_1.5_gt5": 77,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 98,
+      "speicher_2.0_gt5": 88,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 38,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       175,
+       69
+      ],
+      "prozessor_frei": [
+       25,
+       0
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       102,
+       0
+      ],
+      "gemischt": [
+       98,
+       69
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       101,
+       0
+      ],
+      "prozessor_frei": [
+       1,
+       0
+      ],
+      "beide_voll": [
+       98,
+       98
+      ],
+      "gleicher_schwerpunkt": [
+       102,
+       0
+      ],
+      "gemischt": [
+       98,
+       98
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.8,
+    "n": 5,
+    "fall": 200,
+    "gleicher_schwerpunkt": 71,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.420292,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 116.1865795,
+      "unter_fest": 199,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 137.0915759,
+      "unter_fest": 109,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 139.0488351,
+      "unter_fest": 71,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 40,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01650921459,
+      "speicher_1.5_gt1": 181,
+      "speicher_1.5_gt5": 13,
+      "speicher_1.5_max": 0.06742721437,
+      "speicher_2.0_gt1": 181,
+      "speicher_2.0_gt5": 93,
+      "speicher_2.0_max": 0.1111485503,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 139.6183401,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 15,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01381728882,
+      "speicher_1.5_gt1": 95,
+      "speicher_1.5_gt5": 15,
+      "speicher_1.5_max": 0.0654680787,
+      "speicher_2.0_gt1": 102,
+      "speicher_2.0_gt5": 57,
+      "speicher_2.0_max": 0.122890737,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 168.7452572,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 90,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04551747944,
+      "speicher_1.5_gt1": 105,
+      "speicher_1.5_gt5": 79,
+      "speicher_1.5_max": 0.2004429232,
+      "speicher_2.0_gt1": 106,
+      "speicher_2.0_gt5": 88,
+      "speicher_2.0_max": 0.3637384789,
+      "abgang_gt1": 54,
+      "abgang_max": 0.139614534
+     },
+     "maxnutz": {
+      "auslastung_summe": 173.1657624,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 134.2,
+      "speicher_1.1_gt1": 110,
+      "speicher_1.1_gt5": 53,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 127,
+      "speicher_1.5_gt5": 113,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 129,
+      "speicher_2.0_gt5": 119,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 32,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       181,
+       95
+      ],
+      "prozessor_frei": [
+       19,
+       0
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       71,
+       0
+      ],
+      "gemischt": [
+       129,
+       95
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       91,
+       0
+      ],
+      "prozessor_frei": [
+       1,
+       0
+      ],
+      "beide_voll": [
+       108,
+       105
+      ],
+      "gleicher_schwerpunkt": [
+       71,
+       0
+      ],
+      "gemischt": [
+       129,
+       105
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.8,
+    "n": 10,
+    "fall": 200,
+    "gleicher_schwerpunkt": 19,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.4607202,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 113.0069108,
+      "unter_fest": 200,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 148.1117753,
+      "unter_fest": 139,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 139.819083,
+      "unter_fest": 62,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 100,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01873835869,
+      "speicher_1.5_gt1": 199,
+      "speicher_1.5_gt5": 39,
+      "speicher_1.5_max": 0.07724852938,
+      "speicher_2.0_gt1": 199,
+      "speicher_2.0_gt5": 166,
+      "speicher_2.0_max": 0.1284361403,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 140.311064,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 10,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0169061753,
+      "speicher_1.5_gt1": 141,
+      "speicher_1.5_gt5": 9,
+      "speicher_1.5_max": 0.07917658368,
+      "speicher_2.0_gt1": 163,
+      "speicher_2.0_gt5": 54,
+      "speicher_2.0_max": 0.1467351773,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 185.4237025,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 110,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03848225463,
+      "speicher_1.5_gt1": 137,
+      "speicher_1.5_gt5": 92,
+      "speicher_1.5_max": 0.1666271715,
+      "speicher_2.0_gt1": 138,
+      "speicher_2.0_gt5": 115,
+      "speicher_2.0_max": 0.2994873332,
+      "abgang_gt1": 81,
+      "abgang_max": 0.1243691689
+     },
+     "maxnutz": {
+      "auslastung_summe": 193.0104184,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 161.9,
+      "speicher_1.1_gt1": 170,
+      "speicher_1.1_gt5": 141,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 178,
+      "speicher_1.5_gt5": 170,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 181,
+      "speicher_2.0_gt5": 166,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 18,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       197,
+       139
+      ],
+      "prozessor_frei": [
+       3,
+       2
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       19,
+       0
+      ],
+      "gemischt": [
+       181,
+       141
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       61,
+       0
+      ],
+      "prozessor_frei": [
+       0,
+       0
+      ],
+      "beide_voll": [
+       139,
+       137
+      ],
+      "gleicher_schwerpunkt": [
+       19,
+       0
+      ],
+      "gemischt": [
+       181,
+       137
+      ]
+     }
+    }
+   },
+   {
+    "familie": "gegensätzlich",
+    "p": 0.8,
+    "n": 20,
+    "fall": 200,
+    "gleicher_schwerpunkt": 3,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 115.5010283,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 111.7745304,
+      "unter_fest": 200,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 7.771561172e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 6.661338148e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 147.6935747,
+      "unter_fest": 170,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 138.6474817,
+      "unter_fest": 42,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 158,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01887154925,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 46,
+      "speicher_1.5_max": 0.07532781519,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 193,
+      "speicher_2.0_max": 0.1219629261,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 139.1153202,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 2,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.01304469469,
+      "speicher_1.5_gt1": 153,
+      "speicher_1.5_gt5": 1,
+      "speicher_1.5_max": 0.06198896494,
+      "speicher_2.0_gt1": 185,
+      "speicher_2.0_gt5": 46,
+      "speicher_2.0_max": 0.11674126,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 194.2010989,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 133,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03759058283,
+      "speicher_1.5_gt1": 164,
+      "speicher_1.5_gt5": 108,
+      "speicher_1.5_max": 0.153237607,
+      "speicher_2.0_gt1": 164,
+      "speicher_2.0_gt5": 142,
+      "speicher_2.0_max": 0.2457407913,
+      "abgang_gt1": 97,
+      "abgang_max": 0.04031765216
+     },
+     "maxnutz": {
+      "auslastung_summe": 198.8864674,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 180.15,
+      "speicher_1.1_gt1": 196,
+      "speicher_1.1_gt5": 190,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 197,
+      "speicher_1.5_gt5": 197,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 197,
+      "speicher_2.0_gt5": 193,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 13,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       200,
+       153
+      ],
+      "prozessor_frei": [
+       0,
+       0
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       3,
+       0
+      ],
+      "gemischt": [
+       197,
+       153
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       30,
+       0
+      ],
+      "prozessor_frei": [
+       0,
+       0
+      ],
+      "beide_voll": [
+       170,
+       164
+      ],
+      "gleicher_schwerpunkt": [
+       3,
+       0
+      ],
+      "gemischt": [
+       197,
+       164
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.5,
+    "n": 2,
+    "fall": 200,
+    "gleicher_schwerpunkt": 89,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 185.0014689,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 189.6955465,
+      "unter_fest": 105,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 3.330669074e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 189.4938628,
+      "unter_fest": 110,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 189.7553899,
+      "unter_fest": 132,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.00658817449,
+      "speicher_1.5_gt1": 46,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.02774875958,
+      "speicher_2.0_gt1": 74,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.04636291426,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 190.0686663,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 65,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04539158464,
+      "speicher_1.5_gt1": 97,
+      "speicher_1.5_gt5": 41,
+      "speicher_1.5_max": 0.1355171139,
+      "speicher_2.0_gt1": 97,
+      "speicher_2.0_gt5": 41,
+      "speicher_2.0_max": 0.1355171139,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 190.5016104,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 49,
+      "speicher_1.1_gt5": 35,
+      "speicher_1.1_max": 0.2110947028,
+      "speicher_1.5_gt1": 62,
+      "speicher_1.5_gt5": 41,
+      "speicher_1.5_max": 0.2110947028,
+      "speicher_2.0_gt1": 62,
+      "speicher_2.0_gt5": 41,
+      "speicher_2.0_max": 0.2110947028,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 195.0697192,
+      "unter_fest": 185,
+      "neid": 185,
+      "leer_summe": 44.5,
+      "speicher_1.1_gt1": 128,
+      "speicher_1.1_gt5": 126,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 155,
+      "speicher_1.5_gt5": 155,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 155,
+      "speicher_2.0_gt5": 155,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       94,
+       44
+      ],
+      "prozessor_frei": [
+       106,
+       53
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       89,
+       0
+      ],
+      "gemischt": [
+       111,
+       97
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       90,
+       0
+      ],
+      "prozessor_frei": [
+       95,
+       47
+      ],
+      "beide_voll": [
+       15,
+       15
+      ],
+      "gleicher_schwerpunkt": [
+       89,
+       0
+      ],
+      "gemischt": [
+       111,
+       62
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.5,
+    "n": 3,
+    "fall": 200,
+    "gleicher_schwerpunkt": 56,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 185.1089383,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 191.2778039,
+      "unter_fest": 105,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 3.330669074e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 191.2330502,
+      "unter_fest": 119,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 191.426597,
+      "unter_fest": 121,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.007365527522,
+      "speicher_1.5_gt1": 75,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.03066221817,
+      "speicher_2.0_gt1": 94,
+      "speicher_2.0_gt5": 1,
+      "speicher_2.0_max": 0.05071969536,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 191.6937814,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 88,
+      "speicher_1.1_gt5": 1,
+      "speicher_1.1_max": 0.05977330685,
+      "speicher_1.5_gt1": 134,
+      "speicher_1.5_gt5": 64,
+      "speicher_1.5_max": 0.09905686442,
+      "speicher_2.0_gt1": 134,
+      "speicher_2.0_gt5": 64,
+      "speicher_2.0_max": 0.09905686442,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 192.4039693,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 67,
+      "speicher_1.1_gt5": 52,
+      "speicher_1.1_max": 0.2405766495,
+      "speicher_1.5_gt1": 82,
+      "speicher_1.5_gt5": 67,
+      "speicher_1.5_max": 0.2915147196,
+      "speicher_2.0_gt1": 82,
+      "speicher_2.0_gt5": 67,
+      "speicher_2.0_max": 0.2915147196,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 197.7747169,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 85.33333333,
+      "speicher_1.1_gt1": 164,
+      "speicher_1.1_gt5": 164,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 178,
+      "speicher_1.5_gt5": 178,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 178,
+      "speicher_2.0_gt5": 178,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 48,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       94,
+       68
+      ],
+      "prozessor_frei": [
+       106,
+       66
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       56,
+       0
+      ],
+      "gemischt": [
+       144,
+       134
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       81,
+       0
+      ],
+      "prozessor_frei": [
+       95,
+       60
+      ],
+      "beide_voll": [
+       24,
+       22
+      ],
+      "gleicher_schwerpunkt": [
+       56,
+       0
+      ],
+      "gemischt": [
+       144,
+       82
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.5,
+    "n": 5,
+    "fall": 200,
+    "gleicher_schwerpunkt": 13,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 185.0552315,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 193.1482034,
+      "unter_fest": 122,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 193.3649663,
+      "unter_fest": 110,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 193.3847059,
+      "unter_fest": 114,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.006917301416,
+      "speicher_1.5_gt1": 113,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.02869709251,
+      "speicher_2.0_gt1": 133,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.04733542777,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 193.6159312,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 126,
+      "speicher_1.1_gt5": 3,
+      "speicher_1.1_max": 0.05250058481,
+      "speicher_1.5_gt1": 176,
+      "speicher_1.5_gt5": 83,
+      "speicher_1.5_max": 0.110489636,
+      "speicher_2.0_gt1": 176,
+      "speicher_2.0_gt5": 83,
+      "speicher_2.0_max": 0.110489636,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 194.6645231,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 78,
+      "speicher_1.1_gt5": 69,
+      "speicher_1.1_max": 0.2924442747,
+      "speicher_1.5_gt1": 96,
+      "speicher_1.5_gt5": 86,
+      "speicher_1.5_max": 0.2924442747,
+      "speicher_2.0_gt1": 96,
+      "speicher_2.0_gt5": 86,
+      "speicher_2.0_max": 0.2924442747,
+      "abgang_gt1": 10,
+      "abgang_max": 0.1082070898
+     },
+     "maxnutz": {
+      "auslastung_summe": 199.6559484,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 122.6,
+      "speicher_1.1_gt1": 194,
+      "speicher_1.1_gt5": 194,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 196,
+      "speicher_1.5_gt5": 196,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 196,
+      "speicher_2.0_gt5": 196,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 40,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       106,
+       98
+      ],
+      "prozessor_frei": [
+       94,
+       78
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       13,
+       0
+      ],
+      "gemischt": [
+       187,
+       176
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       90,
+       0
+      ],
+      "prozessor_frei": [
+       78,
+       68
+      ],
+      "beide_voll": [
+       32,
+       28
+      ],
+      "gleicher_schwerpunkt": [
+       13,
+       0
+      ],
+      "gemischt": [
+       187,
+       96
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.5,
+    "n": 10,
+    "fall": 200,
+    "gleicher_schwerpunkt": 0,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 185.1249054,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 194.9370185,
+      "unter_fest": 115,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 194.8007679,
+      "unter_fest": 124,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 195.0601577,
+      "unter_fest": 143,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.007932871203,
+      "speicher_1.5_gt1": 115,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.03268104132,
+      "speicher_2.0_gt1": 140,
+      "speicher_2.0_gt5": 5,
+      "speicher_2.0_max": 0.0535774536,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 195.2406084,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 132,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04571879921,
+      "speicher_1.5_gt1": 195,
+      "speicher_1.5_gt5": 116,
+      "speicher_1.5_max": 0.09391595006,
+      "speicher_2.0_gt1": 195,
+      "speicher_2.0_gt5": 116,
+      "speicher_2.0_max": 0.09391595006,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 196.4835189,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 109,
+      "speicher_1.1_gt5": 104,
+      "speicher_1.1_max": 0.2992620998,
+      "speicher_1.5_gt1": 124,
+      "speicher_1.5_gt5": 117,
+      "speicher_1.5_max": 0.2992620998,
+      "speicher_2.0_gt1": 124,
+      "speicher_2.0_gt5": 117,
+      "speicher_2.0_max": 0.2992620998,
+      "abgang_gt1": 19,
+      "abgang_max": 0.1414077988
+     },
+     "maxnutz": {
+      "auslastung_summe": 200.0,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 160.0,
+      "speicher_1.1_gt1": 200,
+      "speicher_1.1_gt5": 200,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 200,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 200,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 36,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       93,
+       92
+      ],
+      "prozessor_frei": [
+       107,
+       103
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       195
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       76,
+       0
+      ],
+      "prozessor_frei": [
+       85,
+       85
+      ],
+      "beide_voll": [
+       39,
+       39
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       124
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.5,
+    "n": 20,
+    "fall": 200,
+    "gleicher_schwerpunkt": 0,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 184.9508509,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 196.1441328,
+      "unter_fest": 134,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 6.661338148e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 196.2092826,
+      "unter_fest": 130,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 196.474892,
+      "unter_fest": 153,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.007751996319,
+      "speicher_1.5_gt1": 138,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.03192121574,
+      "speicher_2.0_gt1": 167,
+      "speicher_2.0_gt5": 11,
+      "speicher_2.0_max": 0.05231483977,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 196.6152137,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 155,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04185066103,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 150,
+      "speicher_1.5_max": 0.09051469796,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 150,
+      "speicher_2.0_max": 0.09051469796,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 197.9436675,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 125,
+      "speicher_1.1_gt5": 113,
+      "speicher_1.1_max": 0.2992445134,
+      "speicher_1.5_gt1": 129,
+      "speicher_1.5_gt5": 118,
+      "speicher_1.5_max": 0.2992445134,
+      "speicher_2.0_gt1": 129,
+      "speicher_2.0_gt5": 118,
+      "speicher_2.0_max": 0.2992445134,
+      "abgang_gt1": 33,
+      "abgang_max": 0.1625946069
+     },
+     "maxnutz": {
+      "auslastung_summe": 200.0,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 180.0,
+      "speicher_1.1_gt1": 200,
+      "speicher_1.1_gt5": 200,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 200,
+      "speicher_1.5_gt5": 200,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 200,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 13,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       104,
+       104
+      ],
+      "prozessor_frei": [
+       96,
+       96
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       200
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       70,
+       0
+      ],
+      "prozessor_frei": [
+       66,
+       66
+      ],
+      "beide_voll": [
+       64,
+       63
+      ],
+      "gleicher_schwerpunkt": [
+       0,
+       0
+      ],
+      "gemischt": [
+       200,
+       129
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.8,
+    "n": 2,
+    "fall": 200,
+    "gleicher_schwerpunkt": 138,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 184.9009964,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 187.420516,
+      "unter_fest": 156,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 3.330669074e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 3.330669074e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 187.5891418,
+      "unter_fest": 50,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 187.5805148,
+      "unter_fest": 159,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.00663631839,
+      "speicher_1.5_gt1": 44,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.02798628683,
+      "speicher_2.0_gt1": 85,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0468109701,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 187.8549359,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 32,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04536720614,
+      "speicher_1.5_gt1": 53,
+      "speicher_1.5_gt5": 30,
+      "speicher_1.5_max": 0.142238467,
+      "speicher_2.0_gt1": 53,
+      "speicher_2.0_gt5": 30,
+      "speicher_2.0_max": 0.142238467,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 188.1163689,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 32,
+      "speicher_1.1_gt5": 22,
+      "speicher_1.1_max": 0.185985123,
+      "speicher_1.5_gt1": 38,
+      "speicher_1.5_gt5": 28,
+      "speicher_1.5_max": 0.185985123,
+      "speicher_2.0_gt1": 38,
+      "speicher_2.0_gt5": 28,
+      "speicher_2.0_max": 0.185985123,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 192.998886,
+      "unter_fest": 194,
+      "neid": 194,
+      "leer_summe": 69.0,
+      "speicher_1.1_gt1": 65,
+      "speicher_1.1_gt5": 65,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 72,
+      "speicher_1.5_gt5": 72,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 72,
+      "speicher_2.0_gt5": 72,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       153,
+       22
+      ],
+      "prozessor_frei": [
+       47,
+       31
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       138,
+       0
+      ],
+      "gemischt": [
+       62,
+       53
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       150,
+       0
+      ],
+      "prozessor_frei": [
+       44,
+       32
+      ],
+      "beide_voll": [
+       6,
+       6
+      ],
+      "gleicher_schwerpunkt": [
+       138,
+       0
+      ],
+      "gemischt": [
+       62,
+       38
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.8,
+    "n": 3,
+    "fall": 200,
+    "gleicher_schwerpunkt": 102,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 185.0065665,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 188.7515395,
+      "unter_fest": 178,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 4.440892099e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 189.5824854,
+      "unter_fest": 38,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 189.2750495,
+      "unter_fest": 145,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.006552530777,
+      "speicher_1.5_gt1": 95,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.02725675541,
+      "speicher_2.0_gt1": 145,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0450568607,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 189.5079167,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 78,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.04256541825,
+      "speicher_1.5_gt1": 88,
+      "speicher_1.5_gt5": 48,
+      "speicher_1.5_max": 0.09933229318,
+      "speicher_2.0_gt1": 88,
+      "speicher_2.0_gt5": 48,
+      "speicher_2.0_max": 0.09933229318,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 190.0337224,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 29,
+      "speicher_1.1_gt5": 24,
+      "speicher_1.1_max": 0.2177629538,
+      "speicher_1.5_gt1": 36,
+      "speicher_1.5_gt5": 25,
+      "speicher_1.5_max": 0.2925093932,
+      "speicher_2.0_gt1": 36,
+      "speicher_2.0_gt5": 25,
+      "speicher_2.0_max": 0.2925093932,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "maxnutz": {
+      "auslastung_summe": 195.8492172,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 100.6666667,
+      "speicher_1.1_gt1": 99,
+      "speicher_1.1_gt5": 99,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 100,
+      "speicher_1.5_gt5": 100,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 100,
+      "speicher_2.0_gt5": 100,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 27,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       170,
+       66
+      ],
+      "prozessor_frei": [
+       30,
+       22
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       102,
+       0
+      ],
+      "gemischt": [
+       98,
+       88
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       162,
+       0
+      ],
+      "prozessor_frei": [
+       22,
+       20
+      ],
+      "beide_voll": [
+       16,
+       16
+      ],
+      "gleicher_schwerpunkt": [
+       102,
+       0
+      ],
+      "gemischt": [
+       98,
+       36
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.8,
+    "n": 5,
+    "fall": 200,
+    "gleicher_schwerpunkt": 58,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 184.9854198,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 189.4014196,
+      "unter_fest": 184,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 4.440892099e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 190.9169461,
+      "unter_fest": 26,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 190.1989912,
+      "unter_fest": 156,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.007469071,
+      "speicher_1.5_gt1": 156,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.03089334346,
+      "speicher_2.0_gt1": 181,
+      "speicher_2.0_gt5": 1,
+      "speicher_2.0_max": 0.05082099496,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 190.4517107,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 114,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0389857338,
+      "speicher_1.5_gt1": 125,
+      "speicher_1.5_gt5": 49,
+      "speicher_1.5_max": 0.09533789498,
+      "speicher_2.0_gt1": 125,
+      "speicher_2.0_gt5": 49,
+      "speicher_2.0_max": 0.09533789498,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 191.2368963,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 23,
+      "speicher_1.1_gt5": 21,
+      "speicher_1.1_max": 0.2850314822,
+      "speicher_1.5_gt1": 24,
+      "speicher_1.5_gt5": 23,
+      "speicher_1.5_max": 0.2850314822,
+      "speicher_2.0_gt1": 24,
+      "speicher_2.0_gt5": 23,
+      "speicher_2.0_max": 0.2850314822,
+      "abgang_gt1": 7,
+      "abgang_max": 0.07777963267
+     },
+     "maxnutz": {
+      "auslastung_summe": 198.3711865,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 131.6,
+      "speicher_1.1_gt1": 143,
+      "speicher_1.1_gt5": 143,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 143,
+      "speicher_1.5_gt5": 143,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 143,
+      "speicher_2.0_gt5": 143,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 32,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       178,
+       104
+      ],
+      "prozessor_frei": [
+       22,
+       21
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       58,
+       0
+      ],
+      "gemischt": [
+       142,
+       125
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       174,
+       0
+      ],
+      "prozessor_frei": [
+       16,
+       15
+      ],
+      "beide_voll": [
+       10,
+       9
+      ],
+      "gleicher_schwerpunkt": [
+       58,
+       0
+      ],
+      "gemischt": [
+       142,
+       24
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.8,
+    "n": 10,
+    "fall": 200,
+    "gleicher_schwerpunkt": 20,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 184.8347439,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 189.0992001,
+      "unter_fest": 198,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 5.551115123e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 5.551115123e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 191.2496261,
+      "unter_fest": 10,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 190.215496,
+      "unter_fest": 186,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.007194525798,
+      "speicher_1.5_gt1": 193,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.02992304825,
+      "speicher_2.0_gt1": 199,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.04946996379,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 190.4585351,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 116,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.03606468635,
+      "speicher_1.5_gt1": 161,
+      "speicher_1.5_gt5": 34,
+      "speicher_1.5_max": 0.1009575572,
+      "speicher_2.0_gt1": 161,
+      "speicher_2.0_gt5": 34,
+      "speicher_2.0_max": 0.1009575572,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 191.3659718,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 10,
+      "speicher_1.1_gt5": 9,
+      "speicher_1.1_max": 0.2254925032,
+      "speicher_1.5_gt1": 10,
+      "speicher_1.5_gt5": 9,
+      "speicher_1.5_max": 0.2254925032,
+      "speicher_2.0_gt1": 10,
+      "speicher_2.0_gt5": 9,
+      "speicher_2.0_max": 0.2254925032,
+      "abgang_gt1": 5,
+      "abgang_max": 0.2102337545
+     },
+     "maxnutz": {
+      "auslastung_summe": 199.7751912,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 162.0,
+      "speicher_1.1_gt1": 180,
+      "speicher_1.1_gt5": 180,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 180,
+      "speicher_1.5_gt5": 180,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 180,
+      "speicher_2.0_gt5": 180,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 25,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       195,
+       156
+      ],
+      "prozessor_frei": [
+       5,
+       5
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       20,
+       0
+      ],
+      "gemischt": [
+       180,
+       161
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       190,
+       0
+      ],
+      "prozessor_frei": [
+       2,
+       2
+      ],
+      "beide_voll": [
+       8,
+       8
+      ],
+      "gleicher_schwerpunkt": [
+       20,
+       0
+      ],
+      "gemischt": [
+       180,
+       10
+      ]
+     }
+    }
+   },
+   {
+    "familie": "ähnlich",
+    "p": 0.8,
+    "n": 20,
+    "fall": 200,
+    "gleicher_schwerpunkt": 2,
+    "regeln": {
+     "fest": {
+      "auslastung_summe": 184.9634775,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_speicher": {
+      "auslastung_summe": 189.2394037,
+      "unter_fest": 199,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 6.661338148e-16,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 6.661338148e-16,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "nur_prozessor": {
+      "auslastung_summe": 191.585741,
+      "unter_fest": 6,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0,
+      "speicher_1.5_gt1": 0,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.0,
+      "speicher_2.0_gt1": 0,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.0,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "asset": {
+      "auslastung_summe": 190.4174957,
+      "unter_fest": 195,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 0,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.007207141559,
+      "speicher_1.5_gt1": 198,
+      "speicher_1.5_gt5": 0,
+      "speicher_1.5_max": 0.02987262074,
+      "speicher_2.0_gt1": 200,
+      "speicher_2.0_gt5": 0,
+      "speicher_2.0_max": 0.04923736256,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "drf": {
+      "auslastung_summe": 190.6640776,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 139,
+      "speicher_1.1_gt5": 0,
+      "speicher_1.1_max": 0.0312108513,
+      "speicher_1.5_gt1": 183,
+      "speicher_1.5_gt5": 22,
+      "speicher_1.5_max": 0.07905095659,
+      "speicher_2.0_gt1": 183,
+      "speicher_2.0_gt5": 22,
+      "speicher_2.0_max": 0.07905095659,
+      "abgang_gt1": 0,
+      "abgang_max": 0.0
+     },
+     "pf": {
+      "auslastung_summe": 191.639316,
+      "unter_fest": 0,
+      "neid": 0,
+      "leer_summe": 0.0,
+      "speicher_1.1_gt1": 6,
+      "speicher_1.1_gt5": 5,
+      "speicher_1.1_max": 0.2684369981,
+      "speicher_1.5_gt1": 6,
+      "speicher_1.5_gt5": 5,
+      "speicher_1.5_max": 0.2684369981,
+      "speicher_2.0_gt1": 6,
+      "speicher_2.0_gt5": 5,
+      "speicher_2.0_max": 0.2684369981,
+      "abgang_gt1": 4,
+      "abgang_max": 0.06855934417
+     },
+     "maxnutz": {
+      "auslastung_summe": 199.9557067,
+      "unter_fest": 200,
+      "neid": 200,
+      "leer_summe": 180.1,
+      "speicher_1.1_gt1": 198,
+      "speicher_1.1_gt5": 198,
+      "speicher_1.1_max": 1.0,
+      "speicher_1.5_gt1": 198,
+      "speicher_1.5_gt5": 198,
+      "speicher_1.5_max": 1.0,
+      "speicher_2.0_gt1": 198,
+      "speicher_2.0_gt5": 198,
+      "speicher_2.0_max": 1.0,
+      "abgang_gt1": 12,
+      "abgang_max": 1.0
+     }
+    },
+    "zustand_vorher": {
+     "drf": {
+      "speicher_frei": [
+       198,
+       181
+      ],
+      "prozessor_frei": [
+       2,
+       2
+      ],
+      "beide_voll": [
+       0,
+       0
+      ],
+      "gleicher_schwerpunkt": [
+       2,
+       0
+      ],
+      "gemischt": [
+       198,
+       183
+      ]
+     },
+     "pf": {
+      "speicher_frei": [
+       194,
+       0
+      ],
+      "prozessor_frei": [
+       1,
+       1
+      ],
+      "beide_voll": [
+       5,
+       5
+      ],
+      "gleicher_schwerpunkt": [
+       2,
+       0
+      ],
+      "gemischt": [
+       198,
+       6
+      ]
+     }
+    }
+   }
+  ]
+ },
+ "varianten": {
+  "zeilen": [
+   {
+    "name": "Grundmischung",
+    "faelle": 3000,
+    "drf_gt1": 1711,
+    "pf_gt1": 1444
+   },
+   {
+    "name": "p = 0,9 statt 0,5 und 0,8",
+    "faelle": 1500,
+    "drf_gt1": 502,
+    "pf_gt1": 223
+   },
+   {
+    "name": "p = 0,5, Familie gegensätzlich",
+    "faelle": 500,
+    "drf_gt1": 227,
+    "pf_gt1": 404
+   },
+   {
+    "name": "Verhältnis log-gleichverteilt (0,01 bis 1), p = 0,5",
+    "faelle": 3000,
+    "drf_gt1": 1298,
+    "pf_gt1": 2220
+   },
+   {
+    "name": "nur fünf feste Auftragstypen",
+    "faelle": 3000,
+    "drf_gt1": 1482,
+    "pf_gt1": 2193
+   }
+  ]
+ },
+ "server": {
+  "zeilen": [
+   {
+    "plus_kerne": 0.25,
+    "plus_speicher": 0.25,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 0,
+     "gt0": 0,
+     "groesst": 0.0
+    },
+    "pf": {
+     "gt1": 0,
+     "gt0": 0,
+     "groesst": 0.0
+    }
+   },
+   {
+    "plus_kerne": 0.25,
+    "plus_speicher": 0.3,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 0,
+     "gt0": 0,
+     "groesst": 0.0
+    },
+    "pf": {
+     "gt1": 24,
+     "gt0": 27,
+     "groesst": 0.1113186902
+    }
+   },
+   {
+    "plus_kerne": 0.25,
+    "plus_speicher": 0.5,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 0,
+     "gt0": 0,
+     "groesst": 0.0
+    },
+    "pf": {
+     "gt1": 172,
+     "gt0": 191,
+     "groesst": 0.3687066583
+    }
+   },
+   {
+    "plus_kerne": 0.25,
+    "plus_speicher": 0.75,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 0,
+     "gt0": 0,
+     "groesst": 0.0
+    },
+    "pf": {
+     "gt1": 303,
+     "gt0": 324,
+     "groesst": 0.4354006694
+    }
+   },
+   {
+    "plus_kerne": 0.1,
+    "plus_speicher": 0.5,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 48,
+     "gt0": 79,
+     "groesst": 0.06942671653
+    },
+    "pf": {
+     "gt1": 744,
+     "gt0": 822,
+     "groesst": 0.4860777443
+    }
+   },
+   {
+    "plus_kerne": 0.0,
+    "plus_speicher": 0.25,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 1534,
+     "gt0": 1843,
+     "groesst": 0.1250265963
+    },
+    "pf": {
+     "gt1": 1454,
+     "gt0": 1498,
+     "groesst": 0.4949653266
+    }
+   },
+   {
+    "plus_kerne": 0.25,
+    "plus_speicher": 0.0,
+    "faelle": 3000,
+    "drf": {
+     "gt1": 1141,
+     "gt0": 1270,
+     "groesst": 0.1276301403
+    },
+    "pf": {
+     "gt1": 1736,
+     "gt0": 1765,
+     "groesst": 0.5555289726
+    }
+   }
+  ]
+ },
+ "bestand": {
+  "zeilen": [
+   {
+    "faktor": 1.1,
+    "faelle": 3000,
+    "ohne_schutz_gt1": 1009,
+    "unter_fest": 667,
+    "rueckstand_median": 0.04230584899,
+    "rueckstand_max": 0.08422451536
+   },
+   {
+    "faktor": 1.5,
+    "faelle": 3000,
+    "ohne_schutz_gt1": 1724,
+    "unter_fest": 1626,
+    "rueckstand_median": 0.1644522246,
+    "rueckstand_max": 0.3164471523
+   },
+   {
+    "faktor": 2.0,
+    "faelle": 3000,
+    "ohne_schutz_gt1": 1850,
+    "unter_fest": 1834,
+    "rueckstand_median": 0.2328976592,
+    "rueckstand_max": 0.4864002094
+   }
+  ]
+ },
+ "kappe": {
+  "zeilen": [
+   {
+    "u_lo": 0.2,
+    "u_hi": 1.0,
+    "gleich_faelle": 703,
+    "gleich_mehr": 0,
+    "gleich_median": 0.0,
+    "gemischt_faelle": 2297,
+    "gemischt_median": 0.0,
+    "alle_faelle": 3000,
+    "speicher_15_gt1": 0
+   },
+   {
+    "u_lo": 0.5,
+    "u_hi": 2.0,
+    "gleich_faelle": 703,
+    "gleich_mehr": 433,
+    "gleich_median": 0.03450557266,
+    "gemischt_faelle": 2297,
+    "gemischt_median": 0.2036619068,
+    "alle_faelle": 3000,
+    "speicher_15_gt1": 671
+   },
+   {
+    "u_lo": 1.0,
+    "u_hi": 4.0,
+    "gleich_faelle": 703,
+    "gleich_mehr": 0,
+    "gleich_median": 0.0,
+    "gemischt_faelle": 2297,
+    "gemischt_median": 0.1425268873,
+    "alle_faelle": 3000,
+    "speicher_15_gt1": 1641
+   },
+   {
+    "u_lo": 50.0,
+    "u_hi": 50.0,
+    "gleich_faelle": 703,
+    "gleich_mehr": 0,
+    "gleich_median": 0.0,
+    "gemischt_faelle": 2297,
+    "gemischt_median": 0.1426675583,
+    "alle_faelle": 3000,
+    "speicher_15_gt1": 1766
+   }
+  ]
+ },
+ "ganz": {
+  "zeilen": [
+   {
+    "auftrag_lo": 0.01,
+    "auftrag_hi": 0.1,
+    "n": 2,
+    "faelle": 600,
+    "verliert_ganzen": 151
+   },
+   {
+    "auftrag_lo": 0.01,
+    "auftrag_hi": 0.1,
+    "n": 5,
+    "faelle": 600,
+    "verliert_ganzen": 329
+   },
+   {
+    "auftrag_lo": 0.05,
+    "auftrag_hi": 0.25,
+    "n": 2,
+    "faelle": 600,
+    "verliert_ganzen": 83
+   },
+   {
+    "auftrag_lo": 0.05,
+    "auftrag_hi": 0.25,
+    "n": 5,
+    "faelle": 600,
+    "verliert_ganzen": 233
+   }
+  ]
+ }
+}
