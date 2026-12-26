@@ -392,7 +392,7 @@ def reiter_regeln():
              [[f"{de(z['u_lo'], 1)} bis {de(z['u_hi'], 1)}" if z["u_lo"] < 50 else "50 (praktisch keine Obergrenze)", tausend(z["alle_faelle"]), f"{z['gleich_mehr']} von {z['gleich_faelle']}", proz(z["gleich_median"]),
                proz(z["gemischt_median"]), f"{z['speicher_15_gt1']} ({proz(z['speicher_15_gt1'] / z['alle_faelle'], 0)})"] for z in zk])
     st.caption("Zweite Tabelle: DRF mit Bestandsschutz (jedes Team behält mindestens seine alten Aufträge) hält niemanden unter seinen alten Aufträgen, kann dafür aber Teams unter den neuen festen Anteil drücken. "
-               "Dritte Tabelle: ganze Aufträge, DRF Auftrag für Auftrag (Umsetzung dieser Demo: Passt der nächste Auftrag eines Teams nicht mehr, scheidet es aus, und die übrigen füllen weiter). "
+               "Dritte Tabelle: ganze Aufträge, DRF Auftrag für Auftrag (Umsetzung dieser Demo: Passt der nächste Auftrag eines Teams nicht mehr, scheidet es aus, und die übrigen füllen weiter; bei Ghodsi u. a. endet die Zuteilung dort für alle). "
                "Vierte Tabelle: DRF mit Obergrenzen; Mehrbelegung heißt: belegte Anteile beider Ressourcen zusammen, geteilt durch die Belegung, wenn jedes Team nur den kleineren Wert aus festem Anteil und Obergrenze bekäme.")
 
     st.subheader("🔬 Warum es keine Regel geben kann")

@@ -227,7 +227,7 @@ def neid(b, x, tol=1e-7):
 
 def drf_ganz(b, grenze=100000):
     """DRF Auftrag für Auftrag: Das Team mit dem kleinsten dominanten Anteil (Gleichstand: kleinster Index) startet einen Auftrag. Passt dessen Auftrag nicht mehr,
-    scheidet es aus, und die übrigen füllen weiter. Das ist eine Umsetzung dieser Demo (ob die Literatur an dieser Stelle anders verfährt, ist nicht geprüft).
+    scheidet es aus, und die übrigen füllen weiter. Das ist eine Umsetzung dieser Demo; Algorithmus 1 bei Ghodsi u. a. (NSDI 2011) beendet die Zuteilung dagegen beim ersten Auftrag, der nicht passt.
     Ergebnis: ganze Aufträge je Team (Ganzzahlen). b: (n, 2)."""
     n = b.shape[0]
     x = np.zeros(n, dtype=np.int64)

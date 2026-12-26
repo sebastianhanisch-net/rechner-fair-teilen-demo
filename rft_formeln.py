@@ -1,7 +1,7 @@
 """Text des Expanders „Mathematische Formulierung“: Modell, Regeln und die Rechnungen 1 bis 7 (die Lesehilfe davor erzeugt tools/set_demo_explainer.py in app.py).
 
-Die Rechnungen sind eigene Herleitungen für genau dieses Modell (zwei Ressourcen, teilbare Aufträge, unbegrenzter Bedarf, ein Pool). Sie beanspruchen keine Neuheit; ob und wo die
-Literatur dieselben Aussagen hat, ist hier nicht geprüft. Jede Rechnung ist von Hand durchgerechnet und in tests/test_oracle_beweise.py per Zufallssuche und Brute Force gegengeprüft.
+Die Rechnungen sind eigene Herleitungen für genau dieses Modell (zwei Ressourcen, teilbare Aufträge, unbegrenzter Bedarf, ein Pool). Sie beanspruchen keine Neuheit; die DRF-Aussagen der
+Rechnungen 1 bis 3 stehen auch bei Ghodsi u. a. (NSDI 2011). Jede Rechnung ist von Hand durchgerechnet und in tests/test_oracle_beweise.py per Zufallssuche und Brute Force gegengeprüft.
 Je Display-Gleichung ein eigener $$-Block."""
 
 MODELL = r"""
@@ -75,7 +75,7 @@ R3_T2 = r"""
 R3_GL3 = r"$$x_A\le\min\Bigl(\frac{1}{2a_1},\frac{1}{2a_2}\Bigr)=\frac{1}{2a_1},\qquad x_B\le\min\Bigl(\frac{1}{2b_1},\frac{1}{2b_2}\Bigr)=\frac{1}{2b_2}.$$"
 R3_T3 = r"""
 Mit (1) sind es genau die festen Anteile. Dann belegt die Zuteilung vom Prozessor nur $\tfrac12+\tfrac{b_1}{2b_2}<1$ und vom Speicher nur $\tfrac{a_2}{2a_1}+\tfrac12<1$: Es bleibt von beidem etwas frei, und ein Team könnte mehr bekommen.
-Das widerspricht (2). *Also gibt es keine Regel mit allen drei Eigenschaften* (gerechnet für dieses Modell mit zwei Ressourcen und zwei Teams; für mehr Teams ist es hier nicht ausgeführt).
+Das widerspricht (2). *Also gibt es keine Regel mit allen drei Eigenschaften* (gerechnet für dieses Modell mit zwei Ressourcen und zwei Teams; für mehr Teams ist es hier nicht ausgeführt; bekannt als Satz 6 bei Ghodsi u. a., NSDI 2011).
 """
 
 R4 = r"""
@@ -117,7 +117,7 @@ R7_GL = r"$$x(P_1,P_2')=x(P_1,P_2)\quad\text{für } P_2'\ge P_2,\ \text{wenn der
 OFFEN = """
 **Was dieser Teil nicht zeigt.** Keine Gewichte der Teams, keine Aufträge, die kommen und gehen, keine Platzierung auf einzelnen Servern, nur zwei Ressourcen, nur ein lügendes Team zugleich und kein Gleichgewicht
 mehrerer Lügner. Für proportionale Fairness mit Obergrenzen und für die maximale Auslastung mit Obergrenzen ist nichts gerechnet. Dass DRF unter den Regeln mit gleich hohem Maß ausgerechnet das Maß $d_i$ nimmt,
-und warum, steht in der Literatur; das Originalpapier wurde für diese Demo nicht gelesen.
+begründen Ghodsi u. a. (NSDI 2011) damit, dass DRF unter den von ihnen betrachteten Regeln als einzige Teilungsanreiz, Strategiesicherheit, Neidfreiheit und Pareto-Effizienz zugleich erfüllt.
 """
 
 

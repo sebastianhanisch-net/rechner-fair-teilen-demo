@@ -44,7 +44,8 @@ NACHBARN = (
 GRENZE_DYNAMIK = "Aufträge, die kommen und gehen, rechnet die Demo nicht; die Aussagen über die Regeln gelten für den Augenblick mit fester Teamliste."
 
 LITERATUR = (
-    "Dominant Resource Fairness (DRF) und die hier verglichenen Eigenschaften sind aus der Literatur bekannt; das Originalpapier wurde für diese Demo nicht gelesen. "
+    "Dominant Resource Fairness (DRF) stammt von Ghodsi u. a. (NSDI 2011). Dort stehen für DRF Teilungsanreiz (mindestens der feste Anteil), Neidfreiheit, kein Vorteil durch falsche Angaben, "
+    "Pareto-Effizienz und dass der Abgang eines Teams keinem schadet, sowie der Satz, dass keine Regel Teilungsanreiz, Pareto-Effizienz und Ressourcenmonotonie zugleich erfüllt. "
     "Die Rechnungen im Formel-Teil sind eigene Herleitungen für genau dieses Modell, per Zufallssuche und Brute Force gegengeprüft, und beanspruchen keine Neuheit."
 )
 
